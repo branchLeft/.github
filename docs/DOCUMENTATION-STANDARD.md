@@ -27,13 +27,13 @@ Bare dates are fine where the date is part of the fact rather than a record of t
 
 Three cases, three treatments.
 
-**Process gating** — "Rob-only", "needs Rob's approval before running". Use the role: *platform owner*, *repo admin*, *operator*. The constraint is real and must survive; the name is an implementation detail of who currently holds the role.
+**Process gating** — "Owner-only", "needs the owner's approval before running". Use the role: *platform owner*, *repo admin*, *operator*. The constraint is real and must survive; the name is an implementation detail of who currently holds the role.
 
-> `Repo visibility is Rob-only per convention` → `Repo visibility is changed by a repo admin`
+> `Repo visibility is owner-only per convention` → `Repo visibility is changed by a repo admin`
 
-**Decision attribution** — "Rob asked for...", "per Rob's direction", "Rob's brief was...". Delete the attribution and state the decision, with its reasoning, as a fact about the system. Who asked for something is not a property of the system; why it is that way is.
+**Decision attribution** — "X asked for...", "per X's direction", "X's brief was...". Delete the attribution and state the decision, with its reasoning, as a fact about the system. Who asked for something is not a property of the system; why it is that way is.
 
-> `Rob's brief was "each client will need config of some description"` → `Each tenant needs its own configuration, so...`
+> `The brief was "each client will need config of some description"` → `Each tenant needs its own configuration, so...`
 
 **Legal and contractual documents** — DPAs, terms, privacy notices, DPIAs. These genuinely need a named accountable party, and inventing a role noun would change what the document asserts. Use an ALL_CAPS placeholder that the executing copy fills in: `[DATA_CONTROLLER_NAME]`, `[PLATFORM_OWNER]`.
 
