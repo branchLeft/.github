@@ -1,7 +1,15 @@
 # .github
 
-Org-wide defaults for [branchLeft](https://github.com/branchLeft) repositories.
+The files branchLeft's repositories share: how to contribute, how to report a security problem, the code of conduct, issue and pull request templates, and the organisation's front page. branchLeft is the company behind PublicPress, its platform for independent and local journalism.
 
-Files here (`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, issue/PR templates) are used automatically by any branchLeft repo that doesn't define its own copy. See [docs/GITHUB-SETUP.md](docs/GITHUB-SETUP.md) for what's configured across the org and why, and `scripts/` for the tooling that applies it.
+GitHub uses these for any branchLeft repository that has no copy of its own. [docs/GITHUB-SETUP.md](docs/GITHUB-SETUP.md) says how the organisation is configured, and [docs/DOCUMENTATION-STANDARD.md](docs/DOCUMENTATION-STANDARD.md) how documentation is written.
 
-[docs/DOCUMENTATION-STANDARD.md](docs/DOCUMENTATION-STANDARD.md) is how documentation and code comments are written across the org.
+## Run and test
+
+There is nothing to build. `bash -n scripts/bootstrap-repo.sh` checks the syntax of the repository set-up script.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report a security problem privately, as the [security policy](SECURITY.md) describes; do not open a public issue.
+
+[MIT](LICENSE).
